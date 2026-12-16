@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://rickzack.github.io/FlexRank/">Project page</a> |
-  <a href="https://openreview.net/forum?id=DK0kvnNelx">Paper</a> |
+  <a href="https://proceedings.mlr.press/v306/zaccone26a.html">Paper</a> |
   <a href="https://arxiv.org/abs/2602.02680">arXiv</a>
 </p>
 
@@ -168,12 +168,18 @@ python -m detect_secrets scan \
 ## Citation
 
 ```bibtex
-@inproceedings{
-  zaccone2026flexrank,
-  title={FlexRank: Nested Low-Rank Knowledge Decomposition for Adaptive Model Deployment},
-  author={Zaccone, Riccardo and Laskaridis, Stefanos and Ciccone, Marco and Horvath, Samuel},
-  booktitle={Forty-third International Conference on Machine Learning},
-  year={2026},
-  url={https://openreview.net/forum?id=DK0kvnNelx}
+@InProceedings{pmlr-v306-zaccone26a,
+  title = 	 {{F}lex{R}ank: Nested Low-Rank Knowledge Decomposition for Adaptive Model Deployment},
+  author =       {Zaccone, Riccardo and Laskaridis, Stefanos and Ciccone, Marco and Horv\'{a}th, Samuel},
+  booktitle = 	 {Proceedings of the 43rd International Conference on Machine Learning},
+  pages = 	 {152741--152765},
+  year = 	 {2026},
+  editor = 	 {Zhang, Tong and Dudik, Miroslav and Jaggi, Martin and Agarwal, Alekh and Li, Sharon and Schuurmans, Dale and Zhu, Jerry and Berkenkamp, Felix and Dong, Hanze and Bietti, Alberto},
+  volume = 	 {306},
+  series = 	 {Proceedings of Machine Learning Research},
+  month = 	 {06--11 Jul},
+  publisher =    {PMLR},
+  pdf = 	 {https://raw.githubusercontent.com/mlresearch/v306/main/assets/zaccone26a/zaccone26a.pdf},
+  url = 	 {https://proceedings.mlr.press/v306/zaccone26a.html}
 }
 ```
